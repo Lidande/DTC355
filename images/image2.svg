@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Illustration of a community workshop with digital learning tools</title>
+<desc id="desc">A bright classroom-style scene shows a presenter, a screen, and participants engaged in a workshop about responsible AI and digital literacy.</desc>
+<defs>
+<linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#0b1324"/>
+<stop offset="100%" stop-color="#10295a"/>
+</linearGradient>
+<linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#ffd166"/>
+<stop offset="100%" stop-color="#ff9d5c"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#bg2)"/>
+<rect x="110" y="100" width="980" height="580" rx="36" fill="#142244" stroke="rgba(255,255,255,.18)"/>
+<rect x="170" y="160" width="420" height="250" rx="28" fill="#0f1835" stroke="#6ca9ff"/>
+<rect x="215" y="205" width="330" height="160" rx="22" fill="#eef2ff"/>
+<path d="M255 270h170M255 305h120M255 340h190" stroke="#5166a8" stroke-width="14" stroke-linecap="round"/>
+<circle cx="915" cy="250" r="95" fill="url(#warm)" opacity=".85"/>
+<rect x="735" y="175" width="250" height="160" rx="80" fill="rgba(255,255,255,.08)"/>
+<g>
+<circle cx="345" cy="560" r="54" fill="#80d9ff"/><rect x="310" y="608" width="70" height="95" rx="25" fill="#80d9ff"/>
+<circle cx="545" cy="545" r="58" fill="#8a7dff"/><rect x="505" y="597" width="80" height="106" rx="28" fill="#8a7dff"/>
+<circle cx="735" cy="560" r="54" fill="#ffd166"/><rect x="700" y="608" width="70" height="95" rx="25" fill="#ffd166"/>
+<circle cx="900" cy="535" r="60" fill="#ff9d5c"/><rect x="858" y="590" width="84" height="116" rx="28" fill="#ff9d5c"/>
+</g>
+<path d="M640 452c30-46 65-74 125-90 68-18 125-7 190 26" fill="none" stroke="#80d9ff" stroke-width="6" stroke-linecap="round"/>
+<path d="M640 490c50-16 96-10 142 10 50 22 82 53 118 98" fill="none" stroke="#8a7dff" stroke-width="6" stroke-linecap="round"/>
+<g fill="#edf2ff" opacity=".85">
+<circle cx="690" cy="415" r="10"/><circle cx="760" cy="395" r="12"/><circle cx="830" cy="388" r="10"/><circle cx="900" cy="404" r="11"/>
+</g>
+</svg>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signal Commons | Contact</title>
+  <meta name="description" content="Contact Signal Commons to ask about workshops, partnerships, or community events.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Signal Commons home">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>Signal Commons</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Programs</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+  <section class="page-hero">
+    <div class="container split-grid">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h1>Let’s build smarter AI habits together.</h1>
+        <p class="lead">This final page gives the site a complete three-page structure and includes a fully styled demo contact form. The form uses front-end JavaScript for a simple confirmation message, which keeps the page functional even without a live backend.</p>
+        <div class="badge-list" aria-label="Contact topics">
+          <span class="badge">Workshops</span>
+          <span class="badge">Community Events</span>
+          <span class="badge">Course Collaborations</span>
+          <span class="badge">Accessibility Reviews</span>
+        </div>
+      </div>
+      <figure class="card image-frame">
+        <img src="images/image3.svg" alt="Network-themed illustration representing connection, communication, and support across a digital system.">
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="container split-grid">
+      <div class="card contact-card">
+        <h2>Send a message</h2>
+        <form id="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div class="form-group">
+            <label for="topic">Topic</label>
+            <input id="topic" name="topic" type="text" placeholder="Workshop request, question, or collaboration idea">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button class="btn primary" type="submit">Submit Demo Form</button>
+          <div class="notice" id="form-notice" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <aside class="stack">
+        <div class="card contact-card">
+          <h2>Why include a contact page?</h2>
+          <p>It rounds out the website architecture, demonstrates reusable design patterns, and shows how one layout system can scale across multiple page types.</p>
+        </div>
+        <div class="card contact-card">
+          <h2>AI transparency</h2>
+          <p class="small">This fictional organization, the written copy, the CSS system, the JavaScript interaction, and the vector artwork were all generated with AI assistance and then refined for consistency and accessibility.</p>
+        </div>
+        <div class="card contact-card">
+          <h2>Accessibility notes</h2>
+          <p class="small">The site includes page titles, descriptive alt text, keyboard-friendly navigation, a skip link, readable contrast, and responsive spacing for smaller screens.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <strong>Signal Commons</strong>
+      <p>A fictional educational resource about responsible AI use.</p>
+    </div>
+    <div>
+      <strong>Pages</strong>
+      <p><a href="index.html">Home</a><br><a href="about.html">Programs</a><br><a href="contact.html">Contact</a></p>
+    </div>
+    <div>
+      <strong>Built with</strong>
+      <p>HTML, CSS, JavaScript, and AI-generated SVG graphics.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

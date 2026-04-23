@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Illustration of support and connection across a digital network</title>
+<desc id="desc">A calm network-themed illustration shows connected nodes, message windows, and a central handoff point to represent communication and support.</desc>
+<defs>
+<linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#07101d"/>
+<stop offset="100%" stop-color="#1d164b"/>
+</linearGradient>
+<linearGradient id="net" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#80d9ff"/>
+<stop offset="100%" stop-color="#8a7dff"/>
+</linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="800" fill="url(#bg3)"/>
+<circle cx="250" cy="150" r="120" fill="#80d9ff" opacity=".12" filter="url(#glow)"/>
+<circle cx="940" cy="620" r="160" fill="#8a7dff" opacity=".12" filter="url(#glow)"/>
+<g stroke="url(#net)" stroke-width="4" fill="none" opacity=".9">
+<path d="M220 240L430 330L620 230L860 320L1000 210"/>
+<path d="M160 500L390 430L610 520L840 440L1020 540"/>
+<path d="M430 330L390 430M620 230L610 520M860 320L840 440"/>
+</g>
+<g fill="#edf2ff">
+<circle cx="220" cy="240" r="14"/><circle cx="430" cy="330" r="16"/><circle cx="620" cy="230" r="15"/><circle cx="860" cy="320" r="16"/><circle cx="1000" cy="210" r="14"/>
+<circle cx="160" cy="500" r="14"/><circle cx="390" cy="430" r="16"/><circle cx="610" cy="520" r="16"/><circle cx="840" cy="440" r="16"/><circle cx="1020" cy="540" r="14"/>
+</g>
+<rect x="120" y="130" width="250" height="130" rx="24" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.18)"/>
+<rect x="805" y="130" width="270" height="140" rx="24" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.18)"/>
+<rect x="455" y="565" width="300" height="130" rx="24" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.18)"/>
+<path d="M165 185h140M165 220h110" stroke="#80d9ff" stroke-width="12" stroke-linecap="round"/>
+<path d="M845 180h155M845 220h120" stroke="#ffd166" stroke-width="12" stroke-linecap="round"/>
+<path d="M500 615h180M500 650h125" stroke="#b5c4ff" stroke-width="12" stroke-linecap="round"/>
+<circle cx="600" cy="390" r="88" fill="url(#net)" opacity=".95"/>
+<path d="M560 392c18-15 35-23 44-23 20 0 38 16 38 37 0 45-42 67-42 67s-43-24-43-67c0-16 13-28 29-28 9 0 18 5 24 14" fill="#0a1427"/>
+</svg>
